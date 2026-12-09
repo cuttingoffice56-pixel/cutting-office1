@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cutting Office - সফটওয়্যার স্পেসিফিকেশন</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif, 'SolaimanLipi', 'Kalpurush';
+            line-height: 1.6;
+            color: #333;
+            max-width: 900px;
+            margin: 20px auto;
+            padding: 20px;
+            background-color: #f9f9f9;
+        }
+        .container {
+            background-color: #fff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            text-align: center;
+            color: #1a237e;
+            border-bottom: 2px solid #1a237e;
+            padding-bottom: 10px;
+        }
+        h2 {
+            color: #0d47a1;
+            margin-top: 25px;
+            border-left: 4px solid #0d47a1;
+            padding-left: 10px;
+        }
+        ul {
+            list-style-type: disc;
+            padding-left: 25px;
+        }
+        ul ul {
+            list-style-type: circle;
+            margin-top: 5px;
+            margin-bottom: 10px;
+        }
+        li {
+            margin-bottom: 8px;
+        }
+        .highlight {
+            font-weight: bold;
+            color: #000;
+        }
+        .dashboard-box {
+            background-color: #e3f2fd;
+            padding: 15px;
+            border-radius: 5px;
+            margin-bottom: 20px;
+            border: 1px solid #bbdefb;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Cutting Office</h1>
+
+    <div class="dashboard-box">
+        <h2>Dash Board</h2>
+        <p><span class="highlight">যা থাকবে:</span> Total Worker by Group, LPG Balance, Oxygen Balance, Cutter Nozzle, Cutter Set, Oxygen Meter, LPG Meter, Clam, Gal Kuppa, Pata Kuppa, Flash Back, Niple, 18 No. GI tar, Cutter Tube cole, Today Expenses.</p>
+    </div>
+
+    <h2>Workers Management</h2>
+    <ul>
+        <li><span class="highlight">Worker Appointment Application:</span> এখানে আমার দেওয়া ছবির মতো ফরমে …….. দেওয়া জায়গাগুলো ডাইনামিকভাবে লেখার জন্য খালি ঘর থাকবে।</li>
+        <li><span class="highlight">Workers List:</span> Worker Appointment Application-এ লেখা …….. দেওয়া জায়গাগুলোতে দেওয়া তথ্যগুলো এক্সেল শিটের মাধ্যমে সংরক্ষিত হবে। যেমন- তারিখ- নাম- পদবী- মোবাইল নং। HR থেকে নিয়োগ সম্পন্ন করলে- নাম- পদবী- মোবাইল নং-এর সাথে নতুন করে যোগদানের তারিখ, কার্ড নম্বর, ছবি যুক্ত হবে। এবং শেষে Resign নামের একটি ঘর খালি থাকবে। যা HR ও Cutting Cashier উভয় দেখতে পারবে।</li>
+        <li><span class="highlight">Appointment Conformation:</span> Worker Appointment Application-এ দেওয়া তথ্য (যেমন- তারিখ- নাম- পদবী- মোবাইল নং) গুলো HR এর নিকট Approved / Reject-এর জন্য যাবে। HR থেকে Approved করলে HR এর নিকট যোগদানের তারিখ, কার্ড নম্বর, ছবি চাইবে। HR থেকে উক্ত তথ্য প্রদান করে সাবমিট করলে নিয়োগ সম্পন্ন দেখাবে। আবার যদি HR থেকে Reject করে তাহলে Workers List- থেকে নাম বাদ যাবে।</li>
+        <li><span class="highlight">রাফ খাতা (Total Workers Name Entry):</span> ক্রমিক নং, নাম, পদবী হবে। এবার পদবী অনুযায়ী গ্রুপে ভাগ হয়ে যাবে। নামের ঘরে Workers List-এর নামগুলো দেখাবে। নামে ক্লিক করলে অটোমেটিকলি পদবী বসবে। যা pdf আকারে সংরক্ষণ বা প্রিন্ট করা যাবে।</li>
+        <li><span class="highlight">প্রতিবেদন:</span> এখান থেকে প্রতি Group-এ কত জন অটোমেটিক প্রতিবেদন তৈরি হবে। এটা আবার আমার দেওয়া ছবি () আকারে প্রিন্ট হবে। এখান থেকে এইচ.আর. বিভাগের জন্য অটো এক্সেল শিট আকারে Day by Day নিচে বসবে।</li>
+        <li><span class="highlight">হাজিরা খাতা:</span> রাফ খাতা থেকে এখানে Group by Group ভাগ হয়ে ক্রঃ, নাম, পদবী, সময় (ইন-টাইম টু আউট টাইম), ঘন্টা (এটা ডাইনামিক থাকবে, যা ম্যানুয়াল ভাবে বসানো হবে), রেফার। প্রতিদিনের হাজিরা খাতা pdf আকারে সংরক্ষণ বা প্রিন্ট করা যাবে। (আমার দেওয়া ছবির মত)</li>
+        <li><span class="highlight">অগ্রিম খাতা:</span> Group by Group ভাবে আলাদা আলাদা ভাবে যে যে শ্রমিক অগ্রিম হিসেবে টাকা গ্রহণ করে তা এখানে এন্ট্রি হবে। (তারিখ, নাম, পদবী, কার্ড নং-, টাকা, স্বাঃ)। এখান থেকে সরাসরি যার যার কার্ডে অগ্রিম অটোমেটিক উঠবে।</li>
+        <li><span class="highlight">হাজিরা কার্ড:</span> হাজিরা খাতায় তথ্য-এর ভিত্তিতে যার যার নামের হাজিরা কার্ডে তারিখ, ঘন্টা, স্বাঃ, অগ্রিম আসবে। (আমার দেওয়া ছবির মত)</li>
+        <li><span class="highlight">বিল শীট:</span> প্রতি ১৫ দিন পর পর বিল শীট তৈরি হবে। ১ তারিখ থেকে ১৫ তারিখ এবং ১৬ তারিখ থেকে ২৮ বা ২৯ বা ৩০ বা ৩১ তারিখ (যে মাস যে তারিখে শেষ হয়)। প্রতিটি Group এর জন্য আলাদা আলাদা বিল শীট হবে। এবার ঐ Group-এর যে যে শ্রমিক বিল তৈরির ১৫ দিনের মধ্যে উপস্থিত ছিল, তাদের হাজিরা কার্ড অনুযায়ী সর্বমোট ঘন্টা অটোমেটিক আসবে। তবে ৮ ঘন্টার বেতন-এর ঘরে টাকার অংক ডাইনামিক ভাবে বসানো হবে। এরপর তবে ৮ ঘন্টার বেতনকে ৮ দ্বারা ভাগ করে হাজিরা কার্ড থেকে আসা মোট ঘন্টা দ্বারা গুন হয়ে মোট টাকা হবে। আমার দেওয়া ছবির মতো।</li>
+    </ul>
+
+    <h2>Equipment’s Info</h2>
+    <ul>
+        <li><span class="highlight">Equipment’s List:</span> সকল Equipment-এর তালিকা আসবে। যেমন- ক্রমিক নং- যন্ত্রাংশের নাম- স্টক- Link- মন্তব্য। এখান থেকে লিংক-এ ক্লিক করলে সরাসরি ঐ যন্ত্রাংশের Stock Register-এ নিয়ে যাবে।</li>
+        <li><span class="highlight">Stock Register</span></li>
+        <li><span class="highlight">Distribute Register:</span> প্রতি ইকুপমেন্ট-এর তালিকা আলাদা Distribute Register হবে। এখানে Distribute করা ইকুপমেন্টস Stock Register থেকে বিয়োগ হবে।</li>
+    </ul>
+
+    <h2>All Form</h2>
+    <ul>
+        <li>Debit / Credit Voucher</li>
+        <li>General Requirement</li>
+        <li>Oxygen Requirement</li>
+        <li>Money Recognition</li>
+        <li>Gate Pass</li>
+        <li>Diesel Balance Report</li>
+    </ul>
+
+    <h2>Accounts</h2>
+    <ul>
+        <li><span class="highlight">Cash Statements:</span> আমার দেওয়া ছবির মতো করে ক্যাশ হিসাব হবে। তবে আমার দেওয়া ছবিতে একপাশে- (জমা/গ্রহণ) ক্রঃ নং, বিবরণ, পৃষ্টা নং, টাকা, মোট টাকা এবং আরেক পাশে (খরচ/প্রদান) ক্রঃ নং, বিবরণ, পৃষ্টা নং, টাকা, মোট টাকা আছে। কিন্তু দুইপাশেই বিবরণের আগে লেজার নামে একটি ঘর বাড়বে এবং লেজার ঘরে লেখা তথ্যের ভিত্তিতে General Ledger-এ ব্যয় হিসাব খুলবে।</li>
+        <li><span class="highlight">General Ledger:</span>
+            <ul>
+                <li><span class="highlight">List of Expenses:</span> ক্রঃ- ব্যয় হিসাব/ বিবরণ- Link- মন্তব্য। এখানে সকল প্রকার ব্যয় হিসাবের তালিকা থাকবে। তালিকায় উল্লেখিত ব্যয় হিসাব/বিবরণ-এর পাশে যে Link থাকবে,</li>
+                <li><span class="highlight">Account Book:</span> List of Expenses-এর ব্যয় হিসাবের পাশের ঐ লিংক-এ ক্লিক করলে একটি আমার দেওয়া ছবির মতো একটি হিসাব খাতা খুলবে। তবে প্রত্যেক পাতার উপরে পৃষ্টা নং ধারাবাহিক ক্রম অনুসারে হবে। Cash Statements-এ লেজারের ঘরের তথ্য অনুযায়ী আমার ছবির মতো করে Account Book চাওয়া তথ্য পূরণ হবে।</li>
+            </ul>
+        </li>
+    </ul>
+
+    <h2>Vehicle Expenses</h2>
+    <ul>
+        <li>ছবির মতো।</li>
+    </ul>
+
+    <h2>Fuel & Others</h2>
+    <ul>
+        <li><span class="highlight">Diesel</span>
+            <ul>
+                <li>Owner Purpose Use</li>
+                <li>Operational Purpose Use</li>
+                <li>Third Party Sales</li>
+            </ul>
+        </li>
+        <li><span class="highlight">Mobil</span>
+            <ul>
+                <li>Owner Purpose Use</li>
+                <li>Operational Purpose Use</li>
+                <li>Third Party Sales</li>
+            </ul>
+        </li>
+        <li><span class="highlight">Hydraulic</span>
+            <ul>
+                <li>Owner Purpose Use</li>
+                <li>Operational Purpose Use</li>
+                <li>Third Party Sales</li>
+            </ul>
+        </li>
+        <li><span class="highlight">Gear Oil</span>
+            <ul>
+                <li>Owner Purpose Use</li>
+                <li>Operational Purpose Use</li>
+                <li>Third Party Sales</li>
+            </ul>
+        </li>
+        <li><span class="highlight">Brake Oil</span>
+            <ul>
+                <li>Owner Purpose Use</li>
+                <li>Operational Purpose Use</li>
+                <li>Third Party Sales</li>
+            </ul>
+        </li>
+        <li><span class="highlight">LPG</span>
+            <ul>
+                <li>Owner Purpose Use</li>
+                <li>Operational Purpose Use</li>
+                <li>Third Party Sales</li>
+            </ul>
+        </li>
+        <li><span class="highlight">+ এখানে ডাইনামিক হবে। চাইলে আরো এড করা যাবে।</span></li>
+    </ul>
+
+    <h2>Compliance</h2>
+    <ul>
+        <li><span class="highlight">বিল শীট:</span> Workers Management এর সাব-মেনু বিল-শীট এর তথ্য হুবহু আসবে। শুধুমাত্র ঘন্টার ঘরে দিন প্রতি ৮ ঘন্টা হিসেবে মোট ঘন্টা আসবে এবং ৮ ঘন্টার বেতন-এর ঘরে টাকার অংক ডাইনামিক ভাবে বসানো হবে। এরপর তবে ৮ ঘন্টার বেতনকে ৮ দ্বারা ভাগ করে এখানে পাওয়া মোট ঘন্টা দ্বারা গুন হয়ে মোট টাকা আসবে।</li>
+        <li><span class="highlight">Stock Register:</span> মেইন মেনু Equipment’s Info-এর সাব-মেনু Stock Register-এর তথ্য আমার দেওয়া ফরমে হুবহু আসবে।</li>
+    </ul>
+
+    <h2>Report</h2>
+    <ul>
+        <li>Monthly (ছবি অনুযায়ী)</li>
+        <li>Half Yearly</li>
+        <li>Yearly</li>
+    </ul>
+</div>
+
+</body>
+</html>
